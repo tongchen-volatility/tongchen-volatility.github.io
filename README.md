@@ -69,7 +69,6 @@ who share related interests.
 - Exact Likelihood Inference and Robust Filtering for Gauss-Cauchy Convolution Models (with Peter Reinhard Hansen).[[arXiv]](https://arxiv.org/abs/2605.01665)
   - Presented at the 2026 SoFiE Conference, University of Macau, Macau.
 - Split-Session Cluster GARCH for Overnight and Intraday Returns: The Role of Tail Heterogeneity (with Xinxian Chen, Peter Reinhard Hansen). [[arXiv]](https://arxiv.org/abs/2607.03669)
-- The Parabolic Mellin Transform: Gamma and Zeta Integral Representations (with Peter Reinhard Hansen). [[arXiv]](https://arxiv.org/abs/2602.17007)
 - Principled Identification of Structural Dynamic Models (with Neville Francis, Peter Reinhard Hansen). [[arXiv]](https://arxiv.org/abs/2512.17005) [[NBER]](https://www.nber.org/papers/w34623)
 - A Unifying Integral Representation of the Gamma Function and Its Reciprocal (with Peter Reinhard Hansen). [[arXiv]](https://arxiv.org/abs/2506.12112)
 - Moments by Integrating the Moment-Generating Function (with Peter Reinhard Hansen). [[arXiv]](https://arxiv.org/abs/2410.23587)
@@ -77,8 +76,10 @@ who share related interests.
 - Volatility Forecasting with Supervised Macroeconomic Uncertainty (with Man Zhang, Xinxian Chen).
 
 ## Publications
+- The Parabolic Mellin Transform: Dirichlet Series and Functional Equations (with Peter Reinhard Hansen).
+  - <strong>Integral Transforms and Special Functions</strong>, forthcoming. [[arXiv]](https://arxiv.org/abs/2602.17007)
 - Option Pricing with Time-Varying Volatility Risk Aversion (with Peter Reinhard Hansen). 
-  - <strong>The Review of Financial Studies</strong>, Vol 39(3): 875-924, 2026.  [[Link]](https://doi.org/10.1093/rfs/hhaf063)
+  - <strong>The Review of Financial Studies</strong>, Vol 39(3): 875-924, 2026. [[Link]](https://doi.org/10.1093/rfs/hhaf063)
 - Convolution-<em>t</em> Distributions (with Peter Reinhard Hansen).
   - <strong>Journal of Econometrics</strong>, Vol 254 (Part B): 106212, 2026. [[Link]](https://doi.org/10.1016/j.jeconom.2026.106212)
 - Cluster GARCH (with Peter Reinhard Hansen, Ilya Archakov).
@@ -126,4 +127,4 @@ who share related interests.
 - 中文名: 童晨 <br />
 - Office: B407, Econ Building, Xiamen University, Fujian 361005, China <br />
 - Email: &nbsp; tongchen@xmu.edu.cn <br />
-- Date: &nbsp; Nov 2, 2026
+- Date: &nbsp; Dec 15, 2026
